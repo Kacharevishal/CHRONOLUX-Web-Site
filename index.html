@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ChronoLux | Luxury Watch Experience</title>
+
+    <meta name="description"
+        content="Discover handcrafted luxury watches inspired by precision engineering and timeless elegance.">
+
+    <meta name="keywords"
+        content="luxury watches, premium watches, swiss watches, watch collection">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Swiper -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- PRELOADER -->
+    <!-- ========================= -->
+
+    <div id="preloader">
+        <div class="loader-logo">
+            CHRONOLUX
+        </div>
+    </div>
+
+    <!-- ========================= -->
+    <!-- HEADER -->
+    <!-- ========================= -->
+
+    <header id="header">
+
+        <div class="container header-container">
+
+            <a href="#" class="logo">
+                CHRONOLUX
+            </a>
+
+            <nav id="navMenu">
+
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="#story">Story</a></li>
+                    <li><a href="#showcase">Watches</a></li>
+                    <li><a href="#news">News</a></li>
+                </ul>
+
+            </nav>
+
+           <div class="header-actions">
+
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Search watches...">
+
+        <button class="search-btn" onclick="searchWatch()">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+    </div>
+
+</div>
+
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- HERO -->
+    <!-- ========================= -->
+
+    <section class="hero" id="hero">
+
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="assets/videos/hero.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <span class="hero-subtitle">
+                MASTERPIECE OF ENGINEERING
+            </span>
+
+            <h1>
+                Beyond Time.
+                Beyond Luxury.
+            </h1>
+
+            <p>
+                Precision-crafted luxury watches designed for pioneers,
+                athletes and visionaries.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#collections" class="btn btn-primary">
+                    Discover Collection
+                </a>
+
+                <a href="#showcase" class="btn btn-secondary">
+                    Explore Watches
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="scroll-indicator">
+            Scroll
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FEATURED COLLECTIONS -->
+    <!-- ========================= -->
+
+    <section class="collections section" id="collections">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>Collections</span>
+
+                <h2>Featured Timepieces</h2>
+
+                <p>
+                    A fusion of advanced technology and timeless elegance.
+                </p>
+
+            </div>
+
+            <div class="collection-grid">
+
+                <article class="collection-card">
+                    <img src="assets/images/watch-1.jpg" alt="">
+                    <div class="card-content">
+                        <h3>RMX Carbon</h3>
+                        <p>Ultra-light carbon architecture.</p>
+                    </div>
+                </article>
+
+                <article class="collection-card">
+                    <img src="assets/images/watch-2.jpg" alt="">
+                    <div class="card-content">
+                        <h3>Chrono Titanium</h3>
+                        <p>Built for endurance and performance.</p>
+                    </div>
+                </article>
+
+                <article class="collection-card">
+                    <img src="assets/images/watch-3.jpg" alt="">
+                    <div class="card-content">
+                        <h3>Royal Sapphire</h3>
+                        <p>Luxury redefined with sapphire crystal.</p>
+                    </div>
+                </article>
+
+                <article class="collection-card">
+                    <img src="assets/images/watch-4.jpg" alt="">
+                    <div class="card-content">
+                        <h3>Tourbillon Elite</h3>
+                        <p>Exceptional craftsmanship and complexity.</p>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- BRAND STORY -->
+    <!-- ========================= -->
+
+    <section class="story section" id="story">
+
+        <div class="container story-grid">
+
+            <div class="story-image">
+                <img src="assets/images/story.jpg" alt="">
+            </div>
+
+            <div class="story-content">
+
+                <span>Our Legacy</span>
+
+                <h2>Crafted For Extraordinary Individuals</h2>
+
+                <p>
+                    Every ChronoLux masterpiece is engineered to deliver
+                    precision, innovation and luxury beyond conventional
+                    watchmaking.
+                </p>
+
+                <div class="stats">
+
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="25">0</h3>
+                        <p>Years</p>
+                    </div>
+
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="120">0</h3>
+                        <p>Countries</p>
+                    </div>
+
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="50000">0</h3>
+                        <p>Collectors</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- PARTNERS -->
+    <!-- ========================= -->
+
+    <section class="partners section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>Ambassadors</span>
+
+                <h2>Elite Partners</h2>
+
+            </div>
+
+            <div class="partner-grid">
+
+                <div class="partner-card">
+                    <img src="assets/images/partner1.jpg" alt="">
+                    <h3>Formula Champion</h3>
+                </div>
+
+                <div class="partner-card">
+                    <img src="assets/images/partner2.jpg" alt="">
+                    <h3>Grand Slam Athlete</h3>
+                </div>
+
+                <div class="partner-card">
+                    <img src="assets/images/partner3.jpg" alt="">
+                    <h3>Olympic Gold Medalist</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- SHOWCASE -->
+    <!-- ========================= -->
+
+    <section class="showcase section" id="showcase">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>Showcase</span>
+
+                <h2>Signature Models</h2>
+
+            </div>
+
+            <div class="swiper watchSwiper">
+
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <img src="assets/images/show1.jpg" alt="">
+                        <h3>Chrono Black Edition</h3>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="assets/images/show2.jpg" alt="">
+                        <h3>Titanium Performance</h3>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="assets/images/show3.jpg" alt="">
+                        <h3>Royal Gold Series</h3>
+                    </div>
+
+                </div>
+
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- NEWS -->
+    <!-- ========================= -->
+<section class="news section" id="news">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Latest Stories</span>
+            <h2>Luxury Journal</h2>
+            <p>
+                Discover the latest innovations, collaborations, and
+                exclusive releases from our world of haute horlogerie.
+            </p>
+        </div>
+
+        <div class="news-grid">
+
+            <article class="news-card">
+
+                <div class="news-date">12 June 2026</div>
+
+                <h3>Introducing the Royal Sapphire Collection</h3>
+
+                <p>
+                    A masterpiece crafted from sapphire crystal,
+                    redefining transparency and elegance.
+                </p>
+
+                <a href="#">Read More →</a>
+
+            </article>
+
+            <article class="news-card">
+
+                <div class="news-date">02 May 2026</div>
+
+                <h3>ChronoLux Partners with Global Athletes</h3>
+
+                <p>
+                    Celebrating precision, performance, and excellence
+                    through elite partnerships worldwide.
+                </p>
+
+                <a href="#">Read More →</a>
+
+            </article>
+
+            <article class="news-card">
+
+                <div class="news-date">18 April 2026</div>
+
+                <h3>Engineering the Future of Luxury Watches</h3>
+
+                <p>
+                    A closer look into the innovations powering our
+                    next-generation timepieces.
+                </p>
+
+                <a href="#">Read More →</a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="newsletter">
+
+    <div class="newsletter-box">
+
+        <span>Exclusive Access</span>
+
+        <h2>Join Our Inner Circle</h2>
+
+        <p>
+            Receive limited-edition releases, event invitations,
+            and luxury watch insights directly in your inbox.
+        </p>
+
+        <form class="newsletter-form">
+
+            <input
+                type="email"
+                placeholder="Enter your email address"
+                required>
+
+            <button type="submit">
+                Subscribe
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+    <footer>
+
+        <div class="container footer-grid">
+
+            <div>
+                <h3>CHRONOLUX</h3>
+                <p>
+                    Precision. Innovation. Luxury.
+                </p>
+            </div>
+
+            <div>
+                <h4>Collections</h4>
+                <ul>
+                    <li><a href="carbon-series.html">Carbon Series</a></li>
+                    <li><a href="titanium-series.html">Titanium Series</a></li>
+                    <li><a href="gold-series.html">Gold Series</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#news">News</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Follow Us</h4>
+
+                <div class="socials">
+
+                    <a href="https://www.instagram.com/chronolux.it/?utm_source=chatgpt.com">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 ChronoLux. All Rights Reserved.
+        </div>
+
+    </footer>
+
+    <!-- Model Viewer -->
+    <script type="module"
+        src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js">
+    </script>
+
+    <!-- GSAP -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js">
+    </script>
+
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js">
+    </script>
+
+    <!-- Swiper -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js">
+    </script>
+
+    <!-- Main JS -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

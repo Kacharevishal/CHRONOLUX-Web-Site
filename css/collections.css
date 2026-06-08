@@ -1,0 +1,174 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    font-family:Arial,sans-serif;
+    overflow-x:hidden;
+}
+
+.collection-hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url("../assets/images/banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero-content h1{
+    font-size:5rem;
+    color:#d4af37;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    color:#ddd;
+    line-height:1.8;
+}
+
+/* ==========================
+   CATEGORY NAVIGATION
+========================== */
+
+.category-nav{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:50px 10%;
+    background:#050505;
+}
+
+.category-btn{
+    text-decoration:none;
+    color:#fff;
+    background:#111;
+    border:1px solid rgba(212,175,55,0.3);
+
+    padding:14px 35px;
+    border-radius:40px;
+
+    font-size:1rem;
+    font-weight:600;
+
+    transition:all .4s ease;
+}
+
+.category-btn:hover{
+    background:#d4af37;
+    color:#000;
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 10px 25px rgba(212,175,55,0.4);
+}
+
+/* Active Page */
+
+.category-btn.active{
+    background:#d4af37;
+    color:#000;
+    box-shadow:
+    0 0 20px rgba(212,175,55,.4);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .category-nav{
+        gap:12px;
+        padding:40px 5%;
+    }
+
+    .category-btn{
+        width:100%;
+        text-align:center;
+    }
+
+}
+
+.collection{
+    padding:80px 10%;
+}
+
+.collection h2{
+    text-align:center;
+    color:#d4af37;
+    font-size:3rem;
+    margin-bottom:50px;
+}
+
+.collection-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.watch-card{
+    position:relative;
+    overflow:hidden;
+    border-radius:25px;
+    transition:.5s;
+}
+
+.watch-card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    transition:.8s;
+}
+
+.watch-card:hover img{
+    transform:scale(1.15);
+}
+
+.watch-info{
+    position:absolute;
+    bottom:20px;
+    left:20px;
+}
+
+.watch-info h3{
+    color:#d4af37;
+}
+
+.stats{
+    padding:100px 10%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+}
+
+.stat-box{
+    background:#111;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.stat-box h2{
+    color:#d4af37;
+    font-size:3rem;
+}
+
+.stat-box p{
+    color:#ddd;
+    margin-top:10px;
+}
